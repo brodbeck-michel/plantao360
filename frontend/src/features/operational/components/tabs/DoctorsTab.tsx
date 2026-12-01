@@ -290,7 +290,7 @@ export function DoctorsTab({ doctors, doctorStats, periodId, onRefresh }: Doctor
           <TextField fullWidth label="Nome" value={form.name} onChange={(e) => setForm((p) => ({ ...p, name: e.target.value }))} sx={{ mt: 1, mb: 2 }} />
           <TextField fullWidth label="CRM" value={form.crm} onChange={(e) => setForm((p) => ({ ...p, crm: e.target.value }))} sx={{ mb: 2 }} />
           <TextField fullWidth select label="Especialidade" value={form.specialty} onChange={(e) => setForm((p) => ({ ...p, specialty: e.target.value }))} sx={{ mb: 2 }}>
-            {['Clinica Medica', 'Pediatria', 'Obstetricia', 'Cirurgia', 'Ortopedia', 'Anestesiologia', 'Radiologia', 'Dermatologia', 'Urologia', 'Infectologia', 'Patologia', 'Neurologia', 'Cardiologia', 'Gastroenterologia', 'Pneumologia'].map((s) => (
+            {['Clinica Medica', 'Pediatria', 'Obstetricia', 'Cirurgia', 'Ortopedia', 'Anestesiologia', 'Radiologia', 'Dermatologia', 'Urologia', 'Infectologia', 'Patologia', 'Neurologia', 'Cardiologia', 'Gastroenterologia', 'Pneumologia', 'Medicina de Emergência'].map((s) => (
               <MenuItem key={s} value={s}>{s}</MenuItem>
             ))}
           </TextField>
